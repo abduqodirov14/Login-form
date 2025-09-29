@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Sayt mobil qurilmalarda ham mos ko‘rinishi uchun -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Login</title>
+
+    <!-- O‘zingiz yozgan style.css fayliga ulash -->
+    <link rel="stylesheet" href="./style.css" />
+
+    <!-- Font Awesome (ikonka uchun) -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <!-- Asosiy konteyner -->
+    <div class="container">
+      <!-- Login oynasi uchun quti -->
+      <div class="box">
+        <div class="box-item">
+          <!-- Sarlavha -->
+          <h1 class="title">Admin Login</h1>
+          <br>
+
+          <!-- Foydalanuvchi nomi kiritish -->
+          <div class="input-group">
+            <i class="fa-solid fa-user"></i>
+            <!-- User ikonkasi -->
+            <input required type="text" placeholder="Username" />
+          </div>
+
+          <!-- Parol kiritish -->
+          <div class="input-group">
+            <i class="fa-solid fa-lock"></i>
+            <!-- Lock (qulf) ikonkasi -->
+            <input required type="password" placeholder="Password" />
+          </div>
+
+          <!-- Yuborish tugmasi -->
+          <button type="submit">Submit</button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

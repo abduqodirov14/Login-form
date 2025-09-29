@@ -1,0 +1,88 @@
+/* Orqa fon */
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    overflow: hidden;
+}
+
+/* Login box */
+.box {
+    width: 350px;
+    padding: 30px;
+    background: #fff;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+
+    /* Animatsiya boshlanishi */
+    transform: translateY(-200%) rotate(-360deg);
+    opacity: 0;
+    animation: rollIn 1.5s ease forwards;
+}
+
+/* Animatsiya keyframes */
+@keyframes rollIn {
+    0% {
+        transform: translateY(-200%) rotate(-360deg);
+        opacity: 0;
+    }
+    70% {
+        transform: translateY(20px) rotate(15deg);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+    }
+}
+
+/* Sarlavha */
+.box h1 {
+    margin-bottom: 20px;
+    font-size: 24px;
+    color: #333;
+}
+
+/* Input va ikonka */
+.input-group {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 10px;
+    margin-bottom: 15px;
+    background: #f9f9f9;
+}
+
+.input-group i {
+    margin-right: 10px;
+    color: #666;
+}
+
+.input-group input {
+    border: none;
+    outline: none;
+    flex: 1;
+    font-size: 14px;
+    background: transparent;
+}
+
+/* Tugma */
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: #2575fc;
+    color: #fff;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #6a11cb;
+}
